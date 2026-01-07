@@ -1,4 +1,7 @@
 //WEATHER APP
+// This is a weather app which finds out the weather of the city that you choose
+//Made by Syed Taha Tanveer
+//On January 7th 2026
     //RETURN 1ST ELEMENT IN THIS CLASS
 const weatherForm = document.querySelector(".weatherForm");
 const cityInput = document.querySelector(".cityInput");
